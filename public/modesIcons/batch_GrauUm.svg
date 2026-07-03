@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="771.02368"
+   height="764.22046"
+   viewBox="0 0 204.00001 202.19999"
+   version="1.1"
+   id="svg1"
+   inkscape:export-batch-name="batch"
+   inkscape:export-batch-path="C:\Users\valen\OneDrive\Documentos\KeaProject\KeaProject\public\modesIcons"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-25.800001"
+       originy="-31.799998"
+       spacingx="0.99999999"
+       spacingy="0.99999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer5"
+     inkscape:label="GrauUm"
+     style="display:inline"
+     transform="translate(-25.800002,-31.799999)">
+    <path
+       id="rect9"
+       style="stroke-width:4.11964;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       d="M 80.400002,31.799999 131.4,35.999999 130.8,225 80.400002,234 99.659698,96.996627 46.800002,137.4 l -21,-12 z"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       id="rect10"
+       style="stroke-width:3.82348;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       d="m 124.43786,143.51135 -24.524848,-14.82339 -29.457797,8.72799 -13.99206,23.32419 13.992042,31.25065 9.052151,2.37725 -5.377758,-12.01106 13.992059,-23.3242 29.458121,-8.72844 7.22027,4.36414 z"
+       transform="matrix(0.86808706,-0.49641198,0.61882203,0.78553122,0,0)" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.11964;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect11"
+       width="89.400002"
+       height="10.2"
+       x="140.40001"
+       y="120" />
+  </g>
+</svg>

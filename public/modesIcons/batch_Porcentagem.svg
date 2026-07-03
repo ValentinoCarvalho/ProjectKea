@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="720.07861"
+   height="686.16803"
+   viewBox="0 0 190.5208 181.54862"
+   version="1.1"
+   id="svg1"
+   inkscape:export-batch-name="batch"
+   inkscape:export-batch-path="C:\Users\valen\OneDrive\Documentos\KeaProject\KeaProject\public\modesIcons"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-43.339597"
+       originy="-40.925702"
+       spacingx="0.99999999"
+       spacingy="0.99999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Porcentagem"
+     style="display:inline"
+     transform="translate(-43.339597,-40.925703)">
+    <path
+       id="rect3"
+       style="stroke-width:4.17066;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       transform="rotate(47.767447)"
+       d="m 157.67249,-112.80158 c 44.40219,12.28356 57.13972,7.20476 66,0 l -12.87695,87.78889 12.87695,109.611117 c -22.55228,-11.425325 -44.16706,-3.456109 -66,0 l 13.36218,-93.2774247 z"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       id="rect4"
+       style="stroke-width:4.67516;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       transform="rotate(-19.740272)"
+       d="M 25.42178,73.196594 45.187748,88.893105 75.221779,73.196594 c -16.553626,15.607379 -7.427661,33.375126 0,51.000006 -23.531575,-7.34722 -34.971032,-4.44893 -49.799999,0 10.981588,-18.31429 10.328433,-35.236126 0,-51.000006 z"
+       sodipodi:nodetypes="cccccc" />
+    <path
+       id="rect5"
+       style="stroke-width:4.11964;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       transform="rotate(19.307565)"
+       d="m 222.99973,93.222755 c 15.47356,4.829531 30.88048,5.284349 46.19999,0 l -11.0439,23.132285 11.0439,24.86772 c -19.26682,-11.03723 -31.87962,-3.08161 -46.19999,0 10.01658,-15.69748 12.21302,-31.63114 0,-48.000005 z"
+       sodipodi:nodetypes="cccccc" />
+  </g>
+</svg>

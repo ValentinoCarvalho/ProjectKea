@@ -1,0 +1,76 @@
+.screenContent{
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.answerBoxContainer{
+    box-sizing: border-box;
+    padding:  0px 20px 20px 20px;
+}
+
+.answerBox{
+    width: 100%;
+    height: 2.8rem;
+    position: relative;
+    font-size: 2.5rem;
+    text-align: center;
+}
+.answerBox::before{
+    content: '';
+    width: 100%;
+    height: 10px;
+    background-color: var(--colorTwo);
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    border-radius: 15px;
+    
+}
+
+.numberKeyboard {
+    background-color: var(--colorOne);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    height: 50vh;
+    box-sizing: border-box;
+    padding: 15px;
+}
+
+.numberBtn {
+    text-align: center;
+    border-radius: var(--border);
+    box-shadow: var(--dropShadow) gray;
+    border: none;
+    background-color: var(--colorTwo);
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.numberBtn:nth-child(10) {
+    background-color: #e5383b;
+}
+
+.numberBtn:nth-child(10):active {
+    background-color: #d13235;
+}
+
+.numberBtn:nth-child(12) {
+    background-color: #7cb518;
+}
+
+.numberBtn:nth-child(12):hover {
+    background-color: #699b14;
+}
+
+.numberBtn:active {
+    text-align: center;
+    border-radius: var(--border);
+    box-shadow: inset 0 3px 3px rgba(0, 0, 0, 0.548);
+    border: none;
+    background-color: var(--colorTwo);
+    color: white;
+}
