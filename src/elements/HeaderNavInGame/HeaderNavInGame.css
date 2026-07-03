@@ -1,0 +1,42 @@
+.headerNavInGame{
+    height: 80px;
+    background-color: var(--colorOne);
+    top: 0px;
+    position: sticky;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0px 20px 0px 20px;
+    justify-content: space-between;
+    color: white;
+    font-size: 2rem;
+    
+}
+
+.returnBtn{
+    height: 50px;
+    width: 90px;
+    border-radius: 50px;
+    border: none;
+    box-shadow: var(--dropShadow) rgb(63, 63, 63);
+    color: white;
+    font-weight: 900;
+    font-size: 2rem;
+}
+
+.textNav{
+    position: relative;
+    color: black;
+}
+
+.textNav::after{
+    content: '';
+    height: 5px;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    left: 0px;
+    top: 100%;
+    border-radius: 25px;
+}

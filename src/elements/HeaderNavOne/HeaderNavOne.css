@@ -1,0 +1,21 @@
+.headerNav {
+    height: 80px;
+    background-color: var(--colorOne);
+    top: 0px;
+    position: sticky;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0px 20px 0px 20px;
+
+}
+
+.returnBtn {
+    height: 50px;
+    width: 90px;
+    border-radius: 50px;
+    border: none;
+    box-shadow: var(--dropShadow) rgb(63, 63, 63);
+    background-color: var(--colorTwo);
+}

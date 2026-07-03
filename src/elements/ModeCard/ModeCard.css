@@ -1,0 +1,41 @@
+.modeCard {
+    width: calc(100% - 40x);
+    height: 100px;
+    padding: 20px;
+    background-color: var(--colorOne);
+    border-radius: var(--border);
+    box-shadow: var(--dropShadow) rgb(180, 180, 180);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 20px 20px 20px;
+}
+
+.modeCard:hover {
+    background-color: rgb(189, 189, 189);
+
+}
+
+.modeCard:active {
+    box-shadow: inset 0px 3px 5px rgb(105, 105, 105);
+}
+
+
+.cardText {
+    width: 70%;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.mathSymbol {
+    background-color: rgb(180, 180, 180);
+    height: 80px;
+    width: 80px;
+    border-radius: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+}

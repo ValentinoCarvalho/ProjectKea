@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="762.19812"
+   height="764.22046"
+   viewBox="0 0 201.66492 202.19999"
+   version="1.1"
+   id="svg1"
+   inkscape:export-batch-name="batch"
+   inkscape:export-batch-path="C:\Users\valen\OneDrive\Documentos\KeaProject\KeaProject\public\modesIcons"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-27.718415"
+       originy="-31.179167"
+       spacingx="0.99999999"
+       spacingy="0.99999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer6"
+     inkscape:label="GrauDois"
+     style="display:inline"
+     transform="translate(-27.718415,-31.179168)">
+    <path
+       id="rect9-6"
+       style="display:inline;stroke-width:4.11964;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       d="m 79.983333,31.179168 50.999997,4.2 -20.10295,96.628072 -37.343317,67.04115 56.306237,-14.11043 11.34003,40.04121 -61.199997,8.4 L 27.718415,229.47926 74.64081,143.48024 99.843029,72.9758 83.646415,54.507365 28.983333,90.57917 l 12,-40.2 z"
+       sodipodi:nodetypes="cccccccccccccc" />
+    <path
+       id="rect10-8"
+       style="display:inline;stroke-width:3.80259;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       d="m 196.41421,50.33937 -30.46274,0.530193 -20.17086,21.479312 2.28719,25.267705 31.48491,17.60254 9.32915,-2.62619 -12.10107,-6.76548 -2.28721,-25.26771 20.17086,-21.479826 8.96845,-0.15606 z" />
+    <rect
+       style="display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.11964;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect11-5"
+       width="89.400002"
+       height="10.2"
+       x="139.98334"
+       y="119.37917" />
+  </g>
+</svg>

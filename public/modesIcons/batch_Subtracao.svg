@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="755.14954"
+   height="244.91341"
+   viewBox="0 0 199.79998 64.800005"
+   version="1.1"
+   id="svg1"
+   inkscape:export-batch-name="batch"
+   inkscape:export-batch-path="C:\Users\valen\OneDrive\Documentos\KeaProject\KeaProject\public\modesIcons"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="-32.400002"
+       originy="-97.799994"
+       spacingx="0.99999999"
+       spacingy="0.99999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Subtracao"
+     style="display:inline"
+     transform="translate(-32.400002,-97.799995)">
+    <path
+       id="rect2"
+       style="stroke-width:4.11964;stroke-linecap:square;stroke-miterlimit:0;paint-order:markers fill stroke"
+       d="M 32.400002,97.799995 82.2,106.2 l 149.99999,-8.400005 -8.4,21.000005 8.4,43.8 c -54.29683,-8.94776 -128.70917,-3.26605 -199.799988,0 11.704777,-30.11257 5.375573,-47.10951 0,-64.800005 z"
+       sodipodi:nodetypes="ccccccc" />
+  </g>
+</svg>
